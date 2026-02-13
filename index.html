@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>For Deeksh ❤️</title>
+
+    <style>
+
+        body{
+            background-color:#ffe6f0;
+            font-family: Arial, sans-serif;
+            text-align:center;
+            padding:40px;
+        }
+
+        .container{
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            max-width:700px;
+            margin:auto;
+            box-shadow:0 0 20px rgba(0,0,0,0.1);
+        }
+
+        img{
+            width:250px;
+            border-radius:15px;
+            margin:15px;
+        }
+
+        button{
+            background:#ff4d88;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#ff1a66;
+        }
+
+        #website{
+            display:none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- QUIZ SECTION -->
+
+<div id="quiz" class="container">
+
+    <h2>To the most amazing girl in the world, answer these to unlock something special 🔐</h2>
+
+    <p>My nickname for you?</p>
+    <input id="q1" type="text">
+
+    <p>Your actual height?</p>
+    <input id="q2" type="text">
+
+    <br><br>
+
+    <button onclick="checkAnswers()">Unlock ❤️</button>
+
+    <p id="error" style="color:red;"></p>
+
+</div>
+
+
+
+<!-- ACTUAL WEBSITE -->
+
+<div id="website" class="container">
+
+    <h1>Hi Cutie 🦭</h1>
+
+    <p>
+        You make my world softer, happier, and a LOT more fun.  
+        So I made this tiny corner of the internet just for you.
+    </p>
+
+    <!-- FIRST COUPLE PHOTO -->
+    <img src="photo1.jpg">
+
+    <!-- SECOND COUPLE PHOTO -->
+    <img src="photo2.jpg">
+
+    <h2>I am SLIGHTLY obsessed with you</h2>
+
+    <p>
+        I love everything about you, from the way you sneeze like you are being kept hostage,  
+        to the way you get shy when I call you mine.
+    </p>
+
+    <button onclick="showBaby()">
+        Do NOT click 😈
+    </button>
+
+    <div id="baby" style="display:none;">
+        <h3>Your little nugget </h3>
+
+        <!-- BABY PHOTO -->
+        <img src="baby.jpg">
+    </div>
+
+    <h2 style="margin-top:30px;">Happy Valentine's Day ❤️</h2>
+
+    <p>No matter where time might take us, I will never stop loving you 😘</p>
+
+</div>
+
+
+
+<script>
+
+function checkAnswers(){
+
+    let a1 = document.getElementById("q1").value.toLowerCase().trim();
+    let a2 = document.getElementById("q2").value.trim();
+
+    if(a1 === "babool" && a2 === "4'11\""){
+        
+        document.getElementById("quiz").style.display="none";
+        document.getElementById("website").style.display="block";
+
+    }
+    else{
+        document.getElementById("error").innerText="Wrong answers 😝 Try again!";
+    }
+}
+
+function showBaby(){
+    document.getElementById("baby").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
